@@ -1,6 +1,6 @@
 # Ketan Momaya
 
-**Client Partner for digital, data and AI, based in Los Angeles**
+**Client Partner for digital, data and AI, based in Greater Los Angeles**
 
 I work with enterprise technology and business leaders to get from strategy to software that ships. That usually means being the one person accountable for the whole engagement, from the first conversation through delivery, with global teams behind me. Most of my work has been in financial services, hi-tech, retail and healthcare.
 
